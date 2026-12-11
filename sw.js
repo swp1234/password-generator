@@ -1,4 +1,4 @@
-const CACHE_NAME = 'password-generator-v2';
+const CACHE_NAME = 'password-generator-v3';
 const URLS_TO_CACHE = [
   './',
   './index.html',
